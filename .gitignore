@@ -12,5 +12,3 @@ __pycache__/
 fire_96.npz
 sim_*.npz
 *.keras
-# Installation de Webots
-Webots/
