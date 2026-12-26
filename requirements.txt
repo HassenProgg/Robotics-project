@@ -1,0 +1,6 @@
+# Dependances Python de FireGuard
+# Simulation Webots (controleurs) et modele de l'Uno : numpy suffit
+numpy>=1.24
+# Entrainement du modele camera (training/) : TensorFlow + Pillow
+tensorflow>=2.13
+pillow>=9.0

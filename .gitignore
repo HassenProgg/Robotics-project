@@ -1,0 +1,16 @@
+# Resultats de simulation (regeneres a chaque lancement)
+webots/logs/
+logs/
+*.mp4
+# Fichiers propres a chaque PC
+webots/worlds/.*.wbproj
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# Jeux de donnees et gros fichiers intermediaires (voir data/README.md)
+*.zip
+fire_96.npz
+sim_*.npz
+*.keras
+# Installation de Webots
+Webots/
