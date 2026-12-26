@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="930" viewBox="0 0 1800 930">
+<rect width="1800" height="930" fill="#ffffff"/>
+<rect x="720" y="250" width="360" height="500" rx="14" fill="#E3F0F4" stroke="#127C91" stroke-width="4"/>
+<text x="900" y="420" font-family="Inter" font-size="30" fill="#0f4c5c" text-anchor="middle" font-weight="600">Arduino Uno R3</text>
+<text x="900" y="458" font-family="Inter" font-size="21" fill="#0f4c5c" text-anchor="middle" font-weight="400">ATmega328P · 16 MHz</text>
+<text x="900" y="490" font-family="Inter" font-size="21" fill="#0f4c5c" text-anchor="middle" font-weight="400">32 Ko Flash · 2 Ko RAM</text>
+<text x="900" y="530" font-family="Inter" font-size="21" fill="#0f4c5c" text-anchor="middle" font-weight="400" font-style="italic">modèle int8 6-12-3</text>
+<text x="738" y="327" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="start" font-weight="600">A0</text>
+<text x="738" y="427" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="start" font-weight="600">A1</text>
+<text x="738" y="587" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="start" font-weight="600">A4 (SDA)</text>
+<text x="738" y="657" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="start" font-weight="600">A5 (SCL)</text>
+<text x="1062" y="327" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="end" font-weight="600">D4</text>
+<text x="1062" y="437" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="end" font-weight="600">D7</text>
+<text x="1062" y="547" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="end" font-weight="600">D8</text>
+<text x="1062" y="657" font-family="Inter" font-size="19" fill="#0f4c5c" text-anchor="end" font-weight="600">D12</text>
+<text x="820" y="735" font-family="Inter" font-size="19" fill="#B91C1C" text-anchor="middle" font-weight="600">5V</text>
+<text x="980" y="735" font-family="Inter" font-size="19" fill="#111827" text-anchor="middle" font-weight="600">GND</text>
+<text x="900" y="282" font-family="Inter" font-size="19" fill="#5B2C83" text-anchor="middle" font-weight="600">USB</text>
+<rect x="740" y="50" width="320" height="100" rx="9" fill="#EEE8F6" stroke="#7B3FB0" stroke-width="3.5"/>
+<text x="900.0" y="86.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Raspberry Pi 4</text>
+<text x="900.0" y="113.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">caméra + modèle de vision</text>
+<path d="M900 150 L900 250" fill="none" stroke="#7B3FB0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="900" cy="150" r="6" fill="#7B3FB0"/>
+<circle cx="900" cy="250" r="6" fill="#7B3FB0"/>
+<text x="915" y="205" font-family="Inter" font-size="19" fill="#7B3FB0" text-anchor="start" font-weight="400">câble USB · série 115 200 bauds (CAM:FEU, CAM:OK, STOP)</text>
+<rect x="150" y="280" width="370" height="80" rx="9" fill="#E8EDF3" stroke="#2D5D8A" stroke-width="3.5"/>
+<text x="335.0" y="306.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Capteur de flamme KY-026</text>
+<text x="335.0" y="333.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">AOUT → A0 · VCC → 5V · GND → GND</text>
+<rect x="150" y="380" width="370" height="80" rx="9" fill="#E8EDF3" stroke="#2D5D8A" stroke-width="3.5"/>
+<text x="335.0" y="406.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Capteur de fumée MQ-2</text>
+<text x="335.0" y="433.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">AOUT → A1 · VCC → 5V · GND → GND</text>
+<rect x="150" y="560" width="370" height="110" rx="9" fill="#F9E5E5" stroke="#D33030" stroke-width="3.5"/>
+<text x="335.0" y="587.5" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Écran LCD 16×2 I2C (0x27)</text>
+<text x="335.0" y="615.0" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">SDA → A4 · SCL → A5</text>
+<text x="335.0" y="642.5" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">VCC → 5V · GND → GND</text>
+<path d="M520 320 L720 320" fill="none" stroke="#F28C28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="320" r="6" fill="#F28C28"/>
+<circle cx="720" cy="320" r="6" fill="#F28C28"/>
+<path d="M520 420 L720 420" fill="none" stroke="#7C7C7C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="420" r="6" fill="#7C7C7C"/>
+<circle cx="720" cy="420" r="6" fill="#7C7C7C"/>
+<path d="M520 590 L720 580" fill="none" stroke="#2F6FD6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="590" r="6" fill="#2F6FD6"/>
+<circle cx="720" cy="580" r="6" fill="#2F6FD6"/>
+<path d="M520 640 L720 650" fill="none" stroke="#9CA3AF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="520" cy="640" r="6" fill="#9CA3AF"/>
+<circle cx="720" cy="650" r="6" fill="#9CA3AF"/>
+<rect x="1280" y="280" width="300" height="80" rx="9" fill="#E8EDF3" stroke="#2D5D8A" stroke-width="3.5"/>
+<text x="1430.0" y="306.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">DHT22 (Wokwi) / DHT11</text>
+<text x="1430.0" y="333.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">DATA → D4 · VCC → 5V · GND</text>
+<rect x="1280" y="390" width="220" height="80" rx="9" fill="#F9E5E5" stroke="#D33030" stroke-width="3.5"/>
+<text x="1390.0" y="416.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Module relais</text>
+<text x="1390.0" y="443.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">IN → D7 · VCC → 5V</text>
+<rect x="1580" y="385" width="180" height="90" rx="9" fill="#F9E5E5" stroke="#D33030" stroke-width="3.5"/>
+<text x="1670.0" y="403.75" font-family="Inter" font-size="21" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Pompe 5 V</text>
+<text x="1670.0" y="430.0" font-family="Inter" font-size="17" fill="#4b5563" text-anchor="middle" dominant-baseline="central">(LED bleue</text>
+<text x="1670.0" y="456.25" font-family="Inter" font-size="17" fill="#4b5563" text-anchor="middle" dominant-baseline="central">dans Wokwi)</text>
+<rect x="1280" y="500" width="300" height="80" rx="9" fill="#F9E5E5" stroke="#D33030" stroke-width="3.5"/>
+<text x="1430.0" y="526.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">Buzzer</text>
+<text x="1430.0" y="553.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">+ → D8 · − → GND</text>
+<rect x="1280" y="610" width="300" height="80" rx="9" fill="#F9E5E5" stroke="#D33030" stroke-width="3.5"/>
+<text x="1430.0" y="636.25" font-family="Inter" font-size="22" fill="#1f2937" text-anchor="middle" dominant-baseline="central" font-weight="600">LED rouge d'alarme</text>
+<text x="1430.0" y="663.75" font-family="Inter" font-size="18" fill="#4b5563" text-anchor="middle" dominant-baseline="central">D12 → 220 Ω → LED → GND</text>
+<path d="M1080 320 L1280 320" fill="none" stroke="#1E9E57" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1080" cy="320" r="6" fill="#1E9E57"/>
+<circle cx="1280" cy="320" r="6" fill="#1E9E57"/>
+<path d="M1080 430 L1280 430" fill="none" stroke="#8B3FD1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1080" cy="430" r="6" fill="#8B3FD1"/>
+<circle cx="1280" cy="430" r="6" fill="#8B3FD1"/>
+<path d="M1500 430 L1580 430" fill="none" stroke="#2F6FD6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1500" cy="430" r="6" fill="#2F6FD6"/>
+<circle cx="1580" cy="430" r="6" fill="#2F6FD6"/>
+<path d="M1080 540 L1280 540" fill="none" stroke="#D4A106" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1080" cy="540" r="6" fill="#D4A106"/>
+<circle cx="1280" cy="540" r="6" fill="#D4A106"/>
+<path d="M1080 650 L1280 650" fill="none" stroke="#D33030" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1080" cy="650" r="6" fill="#D33030"/>
+<circle cx="1280" cy="650" r="6" fill="#D33030"/>
+<text x="1540" y="390" font-family="Inter" font-size="17" fill="#374151" text-anchor="middle" font-weight="400">NO</text>
+<path d="M820 750 L820 800" fill="none" stroke="#D33030" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="820" cy="750" r="6" fill="#D33030"/>
+<circle cx="820" cy="800" r="6" fill="#D33030"/>
+<path d="M980 750 L980 800" fill="none" stroke="#111827" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="980" cy="750" r="6" fill="#111827"/>
+<circle cx="980" cy="800" r="6" fill="#111827"/>
+<rect x="300" y="800" width="590" height="40" rx="6" fill="#FDECEC" stroke="#D33030" stroke-width="2"/>
+<text x="595" y="827" font-family="Inter" font-size="19" fill="#991B1B" text-anchor="middle" font-weight="400">rail 5 V : alimente tous les modules (VCC)</text>
+<rect x="910" y="800" width="590" height="40" rx="6" fill="#F3F4F6" stroke="#111827" stroke-width="2"/>
+<text x="1205" y="827" font-family="Inter" font-size="19" fill="#111827" text-anchor="middle" font-weight="400">rail GND : masse commune de tous les modules</text>
+<text x="900" y="900" font-family="Inter" font-size="20" fill="#4b5563" text-anchor="middle" font-weight="400" font-style="italic">Vrai montage : la pompe a sa propre alimentation, commutée par le relais (COM / NO) ; elle ne passe jamais par l'Uno.</text>
+</svg>

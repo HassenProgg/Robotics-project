@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "author": "Groupe 4IA1 - FireGuard",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 200, "left": 0, "attrs": {} },
+    { "type": "wokwi-flame-sensor", "id": "flame", "top": -40, "left": -260, "attrs": {} },
+    { "type": "wokwi-gas-sensor", "id": "gas", "top": -40, "left": -20, "attrs": { "ppm": "400" } },
+    { "type": "wokwi-dht22", "id": "dht", "top": -80, "left": 240, "attrs": { "temperature": "24", "humidity": "40" } },
+    { "type": "wokwi-relay-module", "id": "relay", "top": 90, "left": 400, "attrs": {} },
+    { "type": "wokwi-resistor", "id": "r_pompe", "top": 30, "left": 600, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_pompe", "top": -40, "left": 640, "attrs": { "color": "blue" } },
+    { "type": "wokwi-resistor", "id": "r_led", "top": 250, "left": 420, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-led", "id": "led_alarme", "top": 190, "left": 460, "attrs": { "color": "red" } },
+    { "type": "wokwi-buzzer", "id": "buzzer", "top": 300, "left": 560, "attrs": { "volume": "0.2" } },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": 460, "left": 20, "attrs": { "pins": "i2c" } }
+  ],
+  "connections": [
+    [ "flame:VCC", "uno:5V", "red", [] ],
+    [ "flame:GND", "uno:GND.2", "black", [] ],
+    [ "flame:AOUT", "uno:A0", "orange", [] ],
+
+    [ "gas:VCC", "uno:5V", "red", [] ],
+    [ "gas:GND", "uno:GND.2", "black", [] ],
+    [ "gas:AOUT", "uno:A1", "gray", [] ],
+
+    [ "dht:VCC", "uno:5V", "red", [] ],
+    [ "dht:GND", "uno:GND.1", "black", [] ],
+    [ "dht:SDA", "uno:4", "green", [] ],
+
+    [ "relay:VCC", "uno:5V", "red", [] ],
+    [ "relay:GND", "uno:GND.1", "black", [] ],
+    [ "relay:IN", "uno:7", "purple", [] ],
+    [ "relay:COM", "uno:5V", "red", [] ],
+    [ "relay:NO", "r_pompe:1", "blue", [] ],
+    [ "r_pompe:2", "led_pompe:A", "blue", [] ],
+    [ "led_pompe:C", "uno:GND.1", "black", [] ],
+
+    [ "uno:12", "r_led:1", "red", [] ],
+    [ "r_led:2", "led_alarme:A", "red", [] ],
+    [ "led_alarme:C", "uno:GND.1", "black", [] ],
+
+    [ "buzzer:2", "uno:8", "yellow", [] ],
+    [ "buzzer:1", "uno:GND.1", "black", [] ],
+
+    [ "lcd:VCC", "uno:5V", "red", [] ],
+    [ "lcd:GND", "uno:GND.3", "black", [] ],
+    [ "lcd:SDA", "uno:A4", "blue", [] ],
+    [ "lcd:SCL", "uno:A5", "white", [] ]
+  ],
+  "dependencies": {}
+}
