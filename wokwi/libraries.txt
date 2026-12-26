@@ -1,0 +1,4 @@
+# Bibliotheques Wokwi (une par ligne)
+DHT sensor library
+Adafruit Unified Sensor
+LiquidCrystal I2C
