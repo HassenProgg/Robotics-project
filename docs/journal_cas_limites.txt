@@ -1,0 +1,44 @@
+FireGuard - journal des evenements
+
+  12.00 s  depart de feu (poubelle)
+  13.86 s  camera : FEU confirme (1.86 s apres le depart)
+  14.30 s  Uno : FEU (2.30 s apres le depart)
+  14.82 s  POMPE EN MARCHE (2.82 s apres le depart du feu)
+  20.93 s  feu eteint (8.93 s apres le depart)
+  29.15 s  pompe arretee
+  40.00 s  PANNE de la Raspberry Pi (plus de camera)
+  42.46 s  Uno : Pi absente, decision par les capteurs seuls
+  45.02 s  depart de feu (poubelle)
+  47.58 s  Uno : FEU (2.56 s apres le depart)
+  48.61 s  POMPE EN MARCHE (3.58 s apres le depart du feu)
+  56.00 s  feu eteint (10.98 s apres le depart)
+  64.99 s  pompe arretee
+  75.01 s  Raspberry Pi remise en marche
+  75.23 s  Uno : Pi detectee
+  80.00 s  PANNE : pompe sans eau (reservoir vide)
+  82.02 s  depart de feu (poubelle)
+  83.30 s  camera : FEU confirme (1.28 s apres le depart)
+  84.45 s  POMPE EN MARCHE (2.43 s apres le depart du feu)
+  84.45 s  Uno : FEU (2.43 s apres le depart)
+ 114.66 s  pompe arretee
+ 124.90 s  POMPE EN MARCHE (42.88 s apres le depart du feu)
+ 135.01 s  eau revenue
+ 151.17 s  feu eteint (69.15 s apres le depart)
+ 155.10 s  pompe arretee
+ 165.02 s  depart de feu (poubelle)
+ 166.24 s  camera : FEU confirme (1.22 s apres le depart)
+ 166.88 s  Uno : FEU (1.86 s apres le depart)
+ 167.39 s  POMPE EN MARCHE (2.37 s apres le depart du feu)
+ 170.02 s  commande STOP envoyee a l'Uno (pompe bloquee 30 s)
+ 170.46 s  pompe arretee
+ 200.16 s  POMPE EN MARCHE (35.14 s apres le depart du feu)
+ 216.32 s  feu eteint (51.30 s apres le depart)
+ 223.71 s  pompe arretee
+ 235.01 s  remise a zero
+ 240.00 s  depart de feu (endroit 3)
+ 241.50 s  camera : FEU confirme (1.50 s apres le depart)
+ 244.19 s  Uno : FEU (4.19 s apres le depart)
+ 245.73 s  POMPE EN MARCHE (5.73 s apres le depart du feu)
+ 253.57 s  feu eteint (13.57 s apres le depart)
+ 264.16 s  pompe arretee
+ 290.02 s  fin du test

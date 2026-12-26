@@ -1,0 +1,27 @@
+FireGuard - journal des evenements
+
+  10.02 s  multiprise qui fume : debut
+  40.00 s  multiprise qui fume : fin
+  60.00 s  lampadaire orange : allume
+  80.00 s  lampadaire orange : eteint
+ 110.02 s  multiprise qui fume : debut
+ 140.00 s  multiprise qui fume : fin
+ 160.00 s  lampadaire orange : allume
+ 180.00 s  lampadaire orange : eteint
+ 210.02 s  multiprise qui fume : debut
+ 240.00 s  multiprise qui fume : fin
+ 260.00 s  lampadaire orange : allume
+ 280.00 s  lampadaire orange : eteint
+ 310.02 s  multiprise qui fume : debut
+ 340.00 s  multiprise qui fume : fin
+ 360.00 s  lampadaire orange : allume
+ 380.00 s  lampadaire orange : eteint
+ 410.02 s  multiprise qui fume : debut
+ 440.00 s  multiprise qui fume : fin
+ 460.00 s  lampadaire orange : allume
+ 480.00 s  lampadaire orange : eteint
+ 510.02 s  multiprise qui fume : debut
+ 540.00 s  multiprise qui fume : fin
+ 560.00 s  lampadaire orange : allume
+ 580.00 s  lampadaire orange : eteint
+ 610.02 s  fin du test
