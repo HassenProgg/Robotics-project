@@ -1,0 +1,13 @@
+FireGuard - mesure Flash / RAM du sketch Arduino Uno (sketch.ino + model.h)
+Compilateur : avr-gcc 7.3 (meme version que l'Arduino IDE), coeur ArduinoCore-avr officiel,
+options de l'IDE : -Os -flto -ffunction-sections -fdata-sections, edition de liens -Wl,--gc-sections
+Bibliotheques : Wire, LiquidCrystal_I2C, DHT sensor library
+
+Sections (avr-size) : .text = 14366 o  .data = 118 o  .bss = 574 o
+Flash utilisee = .text + .data = 14 484 o sur 32 256 o  -> 44,9 %   (cible <= 80 %)
+RAM globales   = .data + .bss  =    692 o sur  2 048 o  -> 33,8 %
+Pile (avr-gcc -fstack-usage) : loop 72 o + fg_predict 34 o + appels Serial/LCD/flottants et interruptions ~ 100 o
+RAM totale estimee ~ 900 o sur 2 048 o -> ~ 44 %   (cible <= 75 %)
+
+A verifier dans l'Arduino IDE (carte "Arduino Uno") : le message de compilation doit afficher
+environ 14 484 octets (44 %) de stockage et 692 octets (33 %) de memoire dynamique.
